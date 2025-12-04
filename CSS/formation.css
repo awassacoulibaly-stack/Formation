@@ -1,0 +1,25 @@
+.page{
+   
+    text-align: center;
+    
+     line-height: 30px; 
+
+}
+.img{
+    border-bottom: 2px solid black;
+}
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+body.white-mode {
+    background-color: #ffffff;
+    color: #000000;
+}
+button{
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
